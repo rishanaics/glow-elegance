@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Glow Elegance</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+<style>
+body { 
+  font-family: sans-serif;
+  color: #333;
+  background-image: url('photo.webp');
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center center;
+  background-attachment: fixed; 
+}
+
+.navbar{
+background-color: #e60073;
+
+
+}
+.navbar-brand,
+.nav-link{
+  color: white ;
+  font-weight:500px;
+
+}
+.one {
+  min-height: 100vh; /* Full screen height */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 0 15px;
+  text-align: center;
+  animation: fadeIn 2s ease-in;
+}
+
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.one h1{
+  font-size:50px;
+  color: #880e4f;
+  font-weight: bold;
+}
+.btn-pink {
+  background-color: #e91e63;
+  border: none;
+  color: white;
+  padding: 10px 25px;
+font-weight: 500;
+border-radius: 500px;
+}
+.btn-pink:hover{
+  background-color: #c2185b;
+}
+.section-title{
+  text-align: center;
+  font-size: 2.5rem;
+  margin-bottom: 2rem;
+  color: #ad1457;
+}
+.card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-top:15px;
+  transition: transform 0.2s ease;
+}
+
+.card:hover img {
+  transform: scale(1.05);
+}
+.card {
+  border: none;
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 20px rgba(233, 30, 99, 0.6); /* Pink glow */
+}
+
+.card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 10px;
+  transition: transform 0.3s ease;
+}
+
+.card:hover img {
+  transform: scale(1.05);
+}
+
+#most-popular .d-flex:hover {
+  box-shadow: 0 0 80px rgba(255, 255, 255, 0.8); /* white light glow */
+  transform: scale(1.02);
+  transition: all 0.3s ease;
+
+
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+}
+
+h5{
+  font-weight: bold;
+}
+h3{
+  color: white;
+  text-align: center;
+  background-color:black;
+
+}
+h2{
+  font-weight: bold;
+
+}
+
+.footer{
+  background-color:#e91e63 ;
+  color: white;
+  text-align: center;
+  margin-top:3rem ;
+  padding:2rem 0 ;
+
+}
+.artist-img-wrapper {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  overflow: hidden;
+  transition: all 0.3s ease-in-out;
+  box-shadow: 0 0 0 transparent;
+}
+
+.artist-img-wrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+.artist-img-wrapper:hover {
+  box-shadow: 0 0 20px rgba(233, 30, 99, 0.6); /* soft pink glow */
+  transform: scale(1.05);
+}
+html {
+  scroll-behavior: smooth;
+}
+
+
+</style>
+  <nav class="navbar navbar-expand-lg sticky-top">
+  <div class="container">
+   <a class="navbar-brand" href="#">
+  <img src="istockphoto.png" alt="Glow" style="height: 51px; width: auto; margin-right: -15px;">
+  Glow & Elegance
+</a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+      <ul class="navbar-nav">
+        <li class="nav-item">
+          <a class="nav-link" href="#Home">Home</a>
+
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#Services">Services</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#about">About</a>
+        </li>
+          <li class="nav-item">
+  <a class="nav-link" href="#Gallery">Gallery</a>
+</li>
+<li class="nav-item">
+  <a class="nav-link" href="#Team">Team</a>
+</li>
+
+
+        <li class="nav-item">
+          <a class="nav-link" href="#Contact">Contact</a>
+        
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<section id="Home" class="one">
+  <div class="container">
+    <h2>Welcome to</h2>
+    <h1>Glow & Elegance</h1>
+    <p class="lead">Where beauty meets perfection</p>
+    <a href="#Contact" class="btn btn-pink mt-4">Book an Appointment</a>
+  </div>
+</section>
+
+
+
+<section id="Services" class="py-s" style="background-color: white; padding: 80px 0; margin-bottom: 60px;">
+
+  <div class="container">
+    <h2 class="section-title">Our Services</h2>
+    <div class="row g-4">
+      <div class="col-md-4 d-flex">
+        <div class="card p-4 text-center h-100 w-100">
+          <h5>Facials & Skin Care</h5>
+          <p>Glow with our luxurious facials and skin<br> treatments</p>
+          <img src="skincare.jpg" alt="Facials & Skin Care">
+        </div>
+      </div>
+
+      <div class="col-md-4 d-flex">
+        <div class="card p-4 text-center h-100 w-100">
+          <h5>Hair Styling</h5>
+          <p>Trendy cuts, coloring, and bridal hairstyles just for you</p>
+          <img src="hair-styling-2.webp" alt="Hair Styling">
+        </div>
+      </div>
+
+      <div class="col-md-4 d-flex">
+        <div class="card p-4 text-center h-100 w-100">
+          <h5>Makeup Services</h5>
+          <p>Party, bridal or everyday – flawless makeup every time</p>
+          <img src="unnamed.jpg" alt="Makeup Services">
+        </div>
+      </div>
+    </div>
+  </div>
+  <br>
+  <br>
+<div class="row g-4 justify-content-center mt-4">
+  <div class="col-md-4 d-flex">
+    <div class="card p-4 text-center h-100 w-100">
+      <h5>Nail Care</h5>
+      <p>Manicures, pedicures & relaxing hand/foot therapies</p>
+      <img src="Manicure-Pedicure.jpg" alt="Nail Care">
+    </div>
+  </div>
+  <div class="col-md-4 d-flex">
+    <div class="card p-4 text-center h-100 w-100">
+      <h5>Bridal Makeup </h5>
+      <p>Elegant and long-lasting bridal looks for your big day</p>
+      <img src="pngtree.jpg" alt="Bridal Makeup">
+    </div>
+  </div>
+</div>
+
+</section>
+<section id="most-popular" style="background-color: #000; padding: 60px 0;">
+  <div class="container">
+    <h2 class="section-title text-white">Most Popular</h2>
+
+    <div class="row g-4">
+      <!-- First block -->
+      <div class="col-md-6 col-12">
+        <div class="card bg-dark text-white p-3" style="border-radius: 15px;">
+          <div class="row g-0 align-items-center">
+            <div class="col-12 col-md-5">
+              <img src="gold-facial-1558613987.jpg" alt="Gold Pack" class="img-fluid rounded" style="width: 100%; height: 100%; object-fit: cover;">
+            </div>
+            <div class="col-12 col-md-7 mt-3 mt-md-0 ps-md-3">
+              <h4>Gold Pack</h4>
+              <p>$69/month</p>
+              <p>Includes premium facial, glow mask, and massage</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Second block -->
+      <div class="col-md-6 col-12">
+        <div class="card bg-dark text-white p-3" style="border-radius: 15px;">
+          <div class="row g-0 align-items-center">
+            <div class="col-12 col-md-5">
+              <img src="isto.jpg" alt="Glow Premium" class="img-fluid rounded" style="width: 100%; height: 260px; object-fit: cover;">
+            </div>
+            <div class="col-12 col-md-7 mt-3 mt-md-0 ps-md-3">
+              <h4>Glow Premium</h4>
+              <p>$89/month</p>
+              <p>Advanced skincare, deep cleansing & brightening pack</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+
+<br>
+<section id="Gallery" class="py-5 bg-light">
+  <div class="container">
+    <h2 class="section-title text-center mb-4">Our Works</h2>
+
+    <div id="worksCarousel" class="carousel slide" data-bs-ride="carousel">
+      <!-- Indicators -->
+      <div class="carousel-indicators">
+        <button type="button" data-bs-target="#worksCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+        <button type="button" data-bs-target="#worksCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+        <button type="button" data-bs-target="#worksCarousel" data-bs-slide-to="2" aria-label="Slide 3"></button>
+      </div>
+
+      <!-- Carousel Items -->
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <img src="nails.png" class="d-block w-100" alt="Nail Art"
+               style="object-fit: cover; width: 100%; height: 400px;">
+          <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded p-2">
+            <h5 class="text-white m-0">NAIL ART</h5>
+            <p class="text-white mb-0">$44</p>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <img src="Bridal-Makeup-Looks.jpg" class="d-block w-100" alt="Bridal Makeup"
+               style="object-fit: cover; width: 100%; height: 400px;">
+          <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded p-2">
+            <h5 class="text-white m-0">BRIDAL MAKEUP</h5>
+            <p class="text-white mb-0">$89</p>
+          </div>
+        </div>
+        <div class="carousel-item">
+          <img src="pink-hair-1450045_1280.jpg" class="d-block w-100" alt="Hair Color"
+               style="object-fit: cover; width: 100%; height: 400px;">
+          <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded p-2">
+            <h5 class="text-white m-0">HAIR COLOR</h5>
+            <p class="text-white mb-0">$32</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Controls -->
+      <button class="carousel-control-prev" type="button" data-bs-target="#worksCarousel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Previous</span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#worksCarousel" data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Next</span>
+      </button>
+    </div>
+  </div>
+</section>
+
+<br>
+<br>
+<br>
+  <section id="about" class="py-s bg-light">
+  <div class="container">
+    <br>
+    <h2 class="section-title">About Us</h2>
+    
+    <div class="row">
+      <!-- Text Section -->
+      <div class="col-md-8">
+        <p>
+          <strong>Glow & Elegance</strong> is a premium beauty parlour dedicated to enhancing your natural beauty. Our expert team delivers high-end services using only the best products.
+        </p>
+        <p>
+          Welcome to GLOW & ELEGANCE, your destination for personalized beauty, relaxation, and self-care. We are more than just a salon — we are a space where transformation begins, confidence grows, and every client is treated with care, respect, and a touch of elegance.
+        </p>
+        <p>
+          Founded on a passion for beauty and a commitment to quality, GLOW & ELEGANCE was created to provide a unique experience in beauty and wellness. From the moment you walk through our doors, you are greeted with warmth and professionalism by a team that truly values your time and trust.
+        </p>
+        <p>
+          Our team of certified stylists, beauty experts, and skin professionals bring years of experience and continuous training to the table. We stay up to date with the latest trends, tools, and techniques, ensuring our clients receive expert service and creative inspiration.
+        </p>
+        <p>
+          We specialize in a full range of beauty services, including:
+        </p>
+        <ul>
+          <li>Hair care – precision haircuts, coloring, keratin treatments, occasion styling</li>
+          <li>Skin treatments – rejuvenating facials, acne care, and glow-enhancing therapies</li>
+          <li>Makeup – everyday elegance, bridal, and party makeup</li>
+          <li>Spa services – massages, scrubs, manicures, pedicures, and more</li>
+        </ul>
+        <p>
+          <strong>Our Philosophy:</strong> At Glow & Elegance, we believe beauty is personal. It’s about finding what makes you feel your best. Every face is unique. Every story is different. And we’re honored to be a part of yours.
+        </p>
+        <p>
+          We also value community. Many of our clients have been with us for years. Whether it’s a quick touch-up or a full day of pampering, we deliver a relaxing and consistent experience.
+        </p>
+      </div>
+
+      <!-- Image Section -->
+      <div class="col-md-4 d-flex align-items-end">
+        <img src="close.png" alt="About Image" class="img-fluid rounded mt-4" style="max-width: 100%; height: auto;">
+      </div>
+    </div>
+    <br>
+  </div>
+</section>
+<br>
+<section id="Team" style="background-color:white; padding: 60px 0;">
+  <div class="container text-center">
+    <h5 style="color: lightpink; letter-spacing: 0.1px;">ARTISTIC DIRECTOR</h5>
+    <h2 class="section-title" style="color: black;">Makeup Artist</h2>
+    <p style="color: lightgray;">Far far away, behind the word mountains, far from the countries Vokalia and Consonantia</p>
+
+    <div class="row justify-content-center">
+  <div class="col-md-3 col-6 mb-4 text-center">
+    <div class="artist-img-wrapper mx-auto mb-2">
+      <img src="323232l.jpg" class="img-fluid rounded-circle">
+    </div>
+    <h5>Makeup Expert</h5>
+    <h6>Lily Antony</h6>
+  </div>
+
+  <div class="col-md-3 col-6 mb-4 text-center">
+    <div class="artist-img-wrapper mx-auto mb-2">
+      <img src="hair.jpg" class="img-fluid rounded-circle">
+    </div>
+    <h5>Director</h5>
+    <h6>Jack John</h6>
+  </div>
+
+  <div class="col-md-3 col-6 mb-4 text-center">
+    <div class="artist-img-wrapper mx-auto mb-2">
+      <img src="1632886194200.webp" class="img-fluid rounded-circle">
+    </div>
+    <h5>Stylist</h5>
+    <h6>Rebeca Roy</h6>
+  </div>
+  <div class="col-md-3 col-6 mb-4 text-center">
+  <div class="artist-img-wrapper mx-auto mb-2">
+    <img src="image.jpg" class="img-fluid rounded-circle">
+  </div>
+  <h5>Beauty Therapist</h5>
+  <h6>Sophia Gomez</h6>
+</div>
+</div>
+</div>
+</section>
+<br>
+<br>
+<br><section id="Contact" class="py-5 bg-light">
+  <div class="container">
+    <h2 class="section-title text-center">Contact Us</h2>
+
+    <div class="row justify-content-center align-items-center">
+      <!-- Image Column (Left Side) -->
+      <div class="col-md-5 text-center mb-4 mb-md-0">
+        <img src="photo.png" alt="Contact Image" class="img-fluid" style="max-width: 100%; height: auto; object-fit: cover;">
+      </div>
+
+      <!-- Form Column (Right Side) -->
+      <div class="col-md-7">
+        <form>
+          <div class="mb-3">
+            <label for="name" class="form-label"><i class="fa-regular fa-user"></i>Name</label>
+            <input type="text" class="form-control" id="name" placeholder="Your Name">
+          </div>
+
+          <div class="mb-3">
+            <label for="email" class="form-label"><i class="fa-regular fa-envelope"></i>Email</label>
+            <input type="email" class="form-control" id="email" placeholder="your@example.com">
+          </div>
+
+          <div class="mb-3">
+            <label for="message" class="form-label"><i class="fa-regular fa-inbox"></i>Message</label>
+            <textarea class="form-control" id="message" rows="5" placeholder="Your message..."></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-pink w-100">Send Message</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+    <footer class="footer mt-5">
+  <div class="container">
+    <p class="mb-0">&copy; 2025 Glow & Elegance Beauty Parlour. All rights reserved.</p>
+  </div>
+</footer>
+
+  </div>
+    
+  </div>
+
+
+</body>
+</html>
